@@ -19,8 +19,8 @@
     "express-rate-limit": "^7.4.1",
     "helmet": "^8.0.0",
     "module-alias": "^2.2.3",
-    "mongodb": "^6.10.0",
-    "mongoose": "^8.8.1",
+    "mongodb": "^8.0.0",
+    "mongoose": "^9.13.7",
     "winston": "^3.17.0"
   },
   "_moduleAliases": {
